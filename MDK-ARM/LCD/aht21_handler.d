@@ -1,0 +1,16 @@
+lcd\aht21_handler.o: ../Application/Handler/aht21_handler.c
+lcd\aht21_handler.o: ../Application/Handler/aht21_handler.h
+lcd\aht21_handler.o: ../Application/Instance/aht21_sensor.h
+lcd\aht21_handler.o: D:\Software\keil5MDK\ARM\ARMCC\Bin\..\include\stdint.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+lcd\aht21_handler.o: D:\Software\keil5MDK\ARM\ARMCC\Bin\..\include\stddef.h
+lcd\aht21_handler.o: ../Core/Inc/FreeRTOSConfig.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+lcd\aht21_handler.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
